@@ -1,0 +1,10 @@
+Built with Fish Audio.
+
+This software uses the Fish Audio S2-Pro model and the Fish-Speech engine,
+licensed under the Fish Audio Research License, Copyright (c) 39 AI, INC.
+All Rights Reserved. See LICENSE for full terms.
+
+Modifications: 12 Labs adds a custom three-tab interface (text-to-speech,
+voice cloning, and Whisper speech-to-text) on top of Fish-Speech. The Fish
+Audio model weights are NOT distributed here; they are downloaded separately
+from https://huggingface.co/fishaudio/s2-pro.

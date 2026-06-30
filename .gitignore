@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+checkpoints/
+references/
+stt_output/
+debug_log.txt
+*.tmp
+.gradio/

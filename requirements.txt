@@ -1,0 +1,5 @@
+# Install PyTorch (GPU or CPU) and Fish-Speech first - see README.
+# Then: pip install -r requirements.txt
+faster-whisper>=1.0.0
+gradio>=6.0
+soundfile>=0.12
